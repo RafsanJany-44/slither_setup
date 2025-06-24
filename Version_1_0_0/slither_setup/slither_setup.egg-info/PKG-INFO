@@ -5,6 +5,7 @@ Summary: A modular signal processing library .
 Home-page: https://github.com/RafsanJany-UST/SigPy
 Author: Rafsan Jany
 Author-email: rafsanjany1213@gmail.com
+License: MIT
 Project-URL: Documentation, https://github.com/RafsanJany-UST/SigPy
 Project-URL: Source, https://github.com/RafsanJany-UST/SigPy
 Project-URL: Bug Tracker, https://github.com/RafsanJany-UST/SigPy/issues
