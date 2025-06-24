@@ -1,0 +1,35 @@
+Metadata-Version: 2.1
+Name: slither_setup
+Version: 1.0.0
+Summary: A modular signal processing library .
+Home-page: https://github.com/RafsanJany-UST/SigPy
+Author: Rafsan Jany
+Author-email: rafsanjany1213@gmail.com
+Project-URL: Documentation, https://github.com/RafsanJany-UST/SigPy
+Project-URL: Source, https://github.com/RafsanJany-UST/SigPy
+Project-URL: Bug Tracker, https://github.com/RafsanJany-UST/SigPy/issues
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: matplotlib
+
+# slither_setup
+
+**slither_setup** is an open-source Python library for signal processing, starting with robust peak detection algorithms.
+
+## Features
+
+- 31+ Peak Detection Methods
+- Benchmarking & Recommendation Engine
+- Clean modular API
+- Supports biosignals, audio, and synthetic data
+
+## Installation
+
+```bash
+pip install slither_setup

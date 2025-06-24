@@ -1,0 +1,16 @@
+LICENSE
+MANIFEST.in
+README.md
+pyproject.toml
+setup.cfg
+setup.py
+slither_setup/__init__.py
+slither_setup/peak_guide.py
+slither_setup/peaks.py
+slither_setup.egg-info/PKG-INFO
+slither_setup.egg-info/SOURCES.txt
+slither_setup.egg-info/dependency_links.txt
+slither_setup.egg-info/not-zip-safe
+slither_setup.egg-info/requires.txt
+slither_setup.egg-info/top_level.txt
+tests/test_runner.py
