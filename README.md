@@ -1,2 +1,2 @@
-# slither-setup
+# slither_setup
 A Python Library
